@@ -23,3 +23,16 @@ b = float(input("enter the second number = "))
 print("Area of rectangle = " , a*b)
 print("Area of square = " , a*a)
 print("Area of circle = ", 3.14*a*a)
+
+
+#CALCULATE SIMPLE INTEREST
+
+Principle = float(input("enter the no. = "))
+Rate = float(input("enter the no. = "))
+Time = float(input("enter the no. = "))
+
+Simple_interest = (Principle*Rate*Time)/100
+Total_amount = Principle+Simple_interest
+
+print("Simple interest is = ", Simple_interest)
+print("Total amount is = ", Total_amount)
